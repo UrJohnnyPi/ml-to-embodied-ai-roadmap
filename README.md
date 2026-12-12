@@ -36,7 +36,6 @@
   - 📁 4_生成式AI
   - 📁 5_World model
   - 📁 6_Pytorch
-  - 📄 Study Index
 - 📁 **论文阅读**
   - 📁 1_具身智能论文
   - 📁 2_相关领域论文
