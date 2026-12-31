@@ -14,12 +14,12 @@
 1. **基础入门**：学习监督/无监督/强化学习/生成式AI的基础概念和经典模型/方法。
 2. **工程实践**：实践 PyTorch，学习训练、部署、调参等等。
 3. **具身智能**：了解具身智能学习路径，按照路径逐条进行：[embodied-ai-start](https://github.com/jiangranlv/embodied-ai-start)
-4. **了解世界模型**：对各个世界模型的经典工作有所了解：
+4. **世界模型**：对各个世界模型的经典工作有所了解：
    - **南洋理工版**：[Awesome-World-Model-for-Robotics-Policy](https://github.com/NTUMARS/Awesome-World-Model-for-Robotics-Policy)
    - **李飞飞版**：[A Functional Taxonomy of World Models](https://worldlabs.ai/blog/taxonomy-of-world-models)
    - **清华大学版**：[Understanding World or Predicting Future? A Comprehensive Survey of World Models](https://arxiv.org/pdf/2411.14499)
    - **金白石版**：[世界模型(World Models)是什么？](https://www.zhihu.com/question/644725384/answer/2047581461201556141)
-5. **了解 RUA**：对 RUA 的经典工作有所了解
+5. **RUA**：对 RUA 的经典工作有所了解
    - **Tingde Liu 版**：[Robot-Use Agent 综述](https://tingdeliu.github.io/RUA-Survey/)
 6. **阅读论文**：深入相关论文，进行精读与复现。
 
